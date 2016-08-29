@@ -1,6 +1,7 @@
 Halcyon non official IDE for nmap
 
-git https://github.com/s4n7h0/Halcyon
+git https://github.com/s4n7h0/Halcyon  
+official  http://halcyon-ide.org/  
 
 **install on debian** (need java and ant) and run:
 
