@@ -11,7 +11,7 @@ official  http://halcyon-ide.org/
  `git clone https://github.com/s4n7h0/Halcyon.git`  
  `cd Halcyon/`  
  `ant`  
- `java -cp opt/Halcyon/src/lib/autocomplete.jar:/opt/Halcyon/src/lib/rsyntaxtextarea.jar:/opt/Halcyon/dist/Halcyon_IDE_v2.0.jar halcyon.ide.HalcyonIDE`  
+ `java -cp /opt/Halcyon/src/lib/autocomplete.jar:/opt/Halcyon/src/lib/rsyntaxtextarea.jar:/opt/Halcyon/dist/Halcyon_IDE_v2.0.jar halcyon.ide.HalcyonIDE`  
 
 
 **Next :**  
