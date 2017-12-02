@@ -1,4 +1,3 @@
-Welcome to the useful wiki!
+Sec and pentest stuff
 
-
-menu ====================================================================>>
+enjoy ;)
