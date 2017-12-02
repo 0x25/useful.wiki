@@ -38,12 +38,12 @@ import xml nmap in workspace (see [nmap beautifull HTML](https://github.com/0x25
 msf > db_import /test/192.168.0.0.nmap.xml
 [*] Importing 'Nmap XML' data
 [*] Import: Parsing with 'Nokogiri v1.8.1'
-[*] Importing host 192.168.0.15
-[*] Importing host 192.168.0.45
-[*] Importing host 192.168.0.47
-[*] Importing host 192.168.0.251
-[*] Importing host 192.168.0.254
-[*] Importing host 192.168.0.40
+[*] Importing host 192.168.0.1x
+[*] Importing host 192.168.0.4x
+[*] Importing host 192.168.0.4x
+[*] Importing host 192.168.0.25x
+[*] Importing host 192.168.0.25x
+[*] Importing host 192.168.0.4x
 [*] Successfully imported /test/192.168.0.0.nmap.xml
 ```
 
