@@ -17,4 +17,18 @@ show workspace (default is *)
 msf > workspace 
 * default
 ```
+add a workspace (-a)
+```
+msf > workspace -a test
+[*] Added workspace: test
+msf > workspace
+  default
+* test
+```
 
+delete a workspace (-d)
+
+select workspace
+```
+msf > workspace test
+```
